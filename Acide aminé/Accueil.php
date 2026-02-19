@@ -23,60 +23,115 @@
         if (isset($_POST['codon'])) {
             $c = strtoupper($_POST['codon']);
             $codons = [
-                'AUG' => 'Méthionine (START)', 
-                'UUU' => 'Phénylalanine', 
-                'UUC' => 'Phénylalanine',
-                //Stop
-                'UAA' => 'STOP', 
-                'UAG' => 'STOP', 
-                'UGA' => 'STOP',  
-                'UGG' => 'Tryptophane',
-                //Leucine
-                'UUA' => 'Leucine',
-                'UUG' => 'Leucine',
-                'CUU' => 'Leucine',
-                'CUC' => 'Leucine',
-                'CUG' => 'Leucine',
-                //Isoleucine
-                'AUU' => 'Isoleucine',
-                'AUC' => 'Isoleucine',
-                'AUA' => 'Isoleucine',
-                //Alanine
-                'GCU' => 'Alanine',
-                'GCC' => 'Alanine',
-                'GCG' => 'Alanine',
-                'GCA' => 'Alanine',
-                //Cystéine
-                'UGU' => 'Cystéine',
-                'UGC' => 'Cystéine',
-                //Arginine
-                'CGU' => 'Arginine',
-                'CGC' => 'Arginine',
-                'CGA' => 'Arginine',
-                'CGG' => 'Arginine',
-                'AGA' => 'Arginine',
-                'AGG' => 'Arginine',
-                //Asparagine
-                'AAU' => 'Asparagine',
-                'AAC' => 'Asparagine',
-                //Acide aspartique
-                'GAU' => 'Acide aspartique',
-                'GAC' => 'Acide aspartique',
-                //Glutamine
-                'CAA' => 'Glutamine',
-                'CAG' => 'Glutamine',
-                //Acide glutamique
-                'GAA' => 'Acide Glutamique',
-                'GAG' => 'Acide Glutamique',
-                //Glycine
-                'GGU' => 'Glycine',
-                'GGC' => 'Glycine',
-                'GGA' => 'Glycine',
-                'GGG' => 'Glycine',
-                //Histidine
-                'CAU' => 'Histidine',
-                'CAC' => 'Histidine',
-            ];
+
+    // Phénylalanine
+    "UUU" => "Phénylalanine",
+    "UUC" => "Phénylalanine",
+
+    // Leucine
+    "UUA" => "Leucine",
+    "UUG" => "Leucine",
+    "CUU" => "Leucine",
+    "CUC" => "Leucine",
+    "CUA" => "Leucine",
+    "CUG" => "Leucine",
+
+    // Isoleucine
+    "AUU" => "Isoleucine",
+    "AUC" => "Isoleucine",
+    "AUA" => "Isoleucine",
+
+    // Méthionine (Start)
+    "AUG" => "Méthionine (Start)",
+
+    // Valine
+    "GUU" => "Valine",
+    "GUC" => "Valine",
+    "GUA" => "Valine",
+    "GUG" => "Valine",
+
+    // Sérine
+    "UCU" => "Sérine",
+    "UCC" => "Sérine",
+    "UCA" => "Sérine",
+    "UCG" => "Sérine",
+    "AGU" => "Sérine",
+    "AGC" => "Sérine",
+
+    // Proline
+    "CCU" => "Proline",
+    "CCC" => "Proline",
+    "CCA" => "Proline",
+    "CCG" => "Proline",
+
+    // Thréonine
+    "ACU" => "Thréonine",
+    "ACC" => "Thréonine",
+    "ACA" => "Thréonine",
+    "ACG" => "Thréonine",
+
+    // Alanine
+    "GCU" => "Alanine",
+    "GCC" => "Alanine",
+    "GCA" => "Alanine",
+    "GCG" => "Alanine",
+
+    // Tyrosine
+    "UAU" => "Tyrosine",
+    "UAC" => "Tyrosine",
+
+    // STOP
+    "UAA" => "STOP",
+    "UAG" => "STOP",
+    "UGA" => "STOP",
+
+    // Histidine
+    "CAU" => "Histidine",
+    "CAC" => "Histidine",
+
+    // Glutamine
+    "CAA" => "Glutamine",
+    "CAG" => "Glutamine",
+
+    // Asparagine
+    "AAU" => "Asparagine",
+    "AAC" => "Asparagine",
+
+    // Lysine
+    "AAA" => "Lysine",
+    "AAG" => "Lysine",
+
+    // Acide aspartique
+    "GAU" => "Acide aspartique",
+    "GAC" => "Acide aspartique",
+
+    // Acide glutamique
+    "GAA" => "Acide glutamique",
+    "GAG" => "Acide glutamique",
+
+    // Cystéine
+    "UGU" => "Cystéine",
+    "UGC" => "Cystéine",
+
+    // Tryptophane
+    "UGG" => "Tryptophane",
+
+    // Arginine
+    "CGU" => "Arginine",
+    "CGC" => "Arginine",
+    "CGA" => "Arginine",
+    "CGG" => "Arginine",
+    "AGA" => "Arginine",
+    "AGG" => "Arginine",
+
+    // Glycine
+    "GGU" => "Glycine",
+    "GGC" => "Glycine",
+    "GGA" => "Glycine",
+    "GGG" => "Glycine"
+
+];
+
             $res = $codons[$c] ?? "Codon inconnu";
             echo "<div class='resultat'>Résultat : $res</div>";
         }
