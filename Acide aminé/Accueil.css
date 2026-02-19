@@ -17,6 +17,8 @@
 
 .menu-options { 
     margin-top: 30px; 
+    border-top: 2px solid #3498db;
+
 }
 
 .menu-options a { 

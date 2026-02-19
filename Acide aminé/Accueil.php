@@ -26,17 +26,62 @@
                 'AUG' => 'Méthionine (START)', 
                 'UUU' => 'Phénylalanine', 
                 'UUC' => 'Phénylalanine',
+                //Stop
                 'UAA' => 'STOP', 
                 'UAG' => 'STOP', 
-                'UGA' => 'STOP', 
-                'GCA' => 'Alanine', 
-                'UGG' => 'Tryptophane'
+                'UGA' => 'STOP',  
+                'UGG' => 'Tryptophane',
+                //Leucine
+                'UUA' => 'Leucine',
+                'UUG' => 'Leucine',
+                'CUU' => 'Leucine',
+                'CUC' => 'Leucine',
+                'CUG' => 'Leucine',
+                //Isoleucine
+                'AUU' => 'Isoleucine',
+                'AUC' => 'Isoleucine',
+                'AUA' => 'Isoleucine',
+                //Alanine
+                'GCU' => 'Alanine',
+                'GCC' => 'Alanine',
+                'GCG' => 'Alanine',
+                'GCA' => 'Alanine',
+                //Cystéine
+                'UGU' => 'Cystéine',
+                'UGC' => 'Cystéine',
+                //Arginine
+                'CGU' => 'Arginine',
+                'CGC' => 'Arginine',
+                'CGA' => 'Arginine',
+                'CGG' => 'Arginine',
+                'AGA' => 'Arginine',
+                'AGG' => 'Arginine',
+                //Asparagine
+                'AAU' => 'Asparagine',
+                'AAC' => 'Asparagine',
+                //Acide aspartique
+                'GAU' => 'Acide aspartique',
+                'GAC' => 'Acide aspartique',
+                //Glutamine
+                'CAA' => 'Glutamine',
+                'CAG' => 'Glutamine',
+                //Acide glutamique
+                'GAA' => 'Acide Glutamique',
+                'GAG' => 'Acide Glutamique',
+                //Glycine
+                'GGU' => 'Glycine',
+                'GGC' => 'Glycine',
+                'GGA' => 'Glycine',
+                'GGG' => 'Glycine',
+                //Histidine
+                'CAU' => 'Histidine',
+                'CAC' => 'Histidine',
             ];
             $res = $codons[$c] ?? "Codon inconnu";
             echo "<div class='resultat'>Résultat : $res</div>";
         }
         ?>
-    </div> <hr>
+    </div> 
 
     <div class="menu-options">
         <h3>Options :</h3>
